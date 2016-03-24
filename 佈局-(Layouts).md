@@ -50,6 +50,6 @@ If you need to define these, try to define them in whatever context they will be
 ~~~
 
 該如何定義佈局外的 `margin`？使用輔助類別(Helper)
-[Continue →](helpers.md)
+[Continue →](https://github.com/EddieWen-Taiwan/rscss/wiki/輔助類別-(Helpers))
 
 <!-- How do you apply margins outside a layout? Try it with Helpers. -->

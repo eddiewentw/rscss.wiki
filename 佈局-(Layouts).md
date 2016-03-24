@@ -1,4 +1,4 @@
-![](images/layouts.png)
+![](https://raw.githubusercontent.com/EddieWen-Taiwan/rscss/Traditional-Chinese/docs/images/layouts.png)
 
 ## 避免定位相關的屬性
 

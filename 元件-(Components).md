@@ -15,6 +15,6 @@
 * 文章卡片 (`.article-card`)
 
 如何用"元素(Elements)"組成一個元件？
-[Continue →](elements.md)
+[Continue →](https://github.com/EddieWen-Taiwan/rscss/wiki/元素-(Elements))
 
 <!-- How do you write a component exactly? Let's learn about Elements. -->

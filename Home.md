@@ -1,14 +1,14 @@
 - [rscss](https://github.com/EddieWen-Taiwan/rscss/wiki/rscss-繁中翻譯)
-- **Components**
+- **元件 (Components)**
   - [元件 (Components)](https://github.com/EddieWen-Taiwan/rscss/wiki/元件-(Components))
   - [元素 (Elements)](https://github.com/EddieWen-Taiwan/rscss/wiki/元素-(Elements))
   - [變形 (Variants)](https://github.com/EddieWen-Taiwan/rscss/wiki/變形-(Variants))
   - [巢狀元件 (Nested Components)](https://github.com/EddieWen-Taiwan/rscss/wiki/巢狀元件-(Nested-components))
   - [佈局 (Layouts)](https://github.com/EddieWen-Taiwan/rscss/wiki/佈局-(Layouts))
   - [輔助類別 (Helpers)](https://github.com/EddieWen-Taiwan/rscss/wiki/輔助類別-(Helpers))
-- **Structure**
+- **結構 (Structure)**
   - [CSS 結構 (Structure)](https://github.com/EddieWen-Taiwan/rscss/wiki/CSS-結構)
-- **Notes**
+- **附註 (Notes)**
   - [陷阱 (Pitfalls)](https://github.com/EddieWen-Taiwan/rscss/wiki/陷阱-(Pitfalls))
   - [擔憂 (Apprehensions)](https://github.com/EddieWen-Taiwan/rscss/wiki/擔憂-(Apprehensions))
   - [其他資源 (Other resources)](https://github.com/EddieWen-Taiwan/rscss/wiki/其他資源)

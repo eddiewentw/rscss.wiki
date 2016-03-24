@@ -2,7 +2,7 @@
 
 <!-- Think in components. Consider each piece of your UI as an individual "component". -->
 
-![](images/component-example.png)
+![](https://raw.githubusercontent.com/EddieWen-Taiwan/rscss/Traditional-Chinese/docs/images/component-example.png)
 
 ## 元件命名
 

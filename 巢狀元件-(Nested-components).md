@@ -86,6 +86,6 @@ Instead, prefer to add a variant to the nested component and apply it from the c
 ~~~
 
 該如何處理清單這種重複元件？佈局(Layouts)
-[Continue →](layouts.md)
+[Continue →](https://github.com/EddieWen-Taiwan/rscss/wiki/佈局-(Layouts))
 
 <!-- What about repeating elements like lists? Learn about Layouts. -->

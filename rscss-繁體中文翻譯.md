@@ -2,6 +2,11 @@
 
 這是一套有系統的 CSS 樣式表邏輯，能夠幫助你建構出一份易於維護修改的 CSS。
 
+<!--
+Reasonable System for CSS Stylesheet Structure.<br>
+A set of simple ideas to guide your process of building maintainable CSS.
+-->
+
 介紹
 ----
 
@@ -13,8 +18,20 @@
 
 **rscss** 正是為了解決以上問題而發展出來的，它並不是一個 CSS 框架，它是一套有跡可循的邏輯系統，幫助開發者建立出個可擴增維護的網頁及應用程式。
 
+<!--
+Any CSS greater than 1000 lines will get unwieldy. You'll eventually run into these common pitfalls:
+
+* "What does this class mean?"
+* "Is this class still being used?"
+* "If I make a new class `green`, will there be a clash?"
+
+**rscss** is an attempt to make sense of all these. It is not a framework. It's simply a set of ideas to guide your process of building maintainable CSS for any modern website or application.
+-->
+
 開始學習"元件(Components)"
 [Continue →](docs/components.md)
+
+<!-- Let's get started by learning about components. -->
 
 ----
 

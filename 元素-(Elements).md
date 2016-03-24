@@ -58,6 +58,6 @@
 ~~~
 
 同一個元件在不同地方會有些差異需要調整，這時可以使用變形(Variants)。
-[Continue →](variants.md)
+[Continue →](https://github.com/EddieWen-Taiwan/rscss/wiki/變形-(Variants))
 
 <!-- Not all elements should always look the same. Variants can help. -->

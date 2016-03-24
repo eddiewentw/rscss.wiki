@@ -2,7 +2,7 @@
 
 <!-- Components may have variants. Elements may have variants, too. -->
 
-![](images/component-modifiers.png)
+![](https://raw.githubusercontent.com/EddieWen-Taiwan/rscss/Traditional-Chinese/docs/images/component-modifiers.png)
 
 ## 變形命名
 

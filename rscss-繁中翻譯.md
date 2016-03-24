@@ -29,7 +29,7 @@ Any CSS greater than 1000 lines will get unwieldy. You'll eventually run into th
 -->
 
 開始學習"元件(Components)"
-[Continue →](docs/components.md)
+[Continue →](https://github.com/EddieWen-Taiwan/rscss/wiki/元件-(Components))
 
 <!-- Let's get started by learning about components. -->
 

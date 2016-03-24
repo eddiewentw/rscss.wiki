@@ -1,7 +1,3 @@
-<!-- ##### Viewing this from GitHub? Visit the website for the full experience. **[rscss.io →](http://rscss.io)** -->
-
-# rscss 繁中翻譯
-
 > Styling CSS without losing your sanity
 
 這是一套有系統的 CSS 樣式表邏輯，能夠幫助你建構出一份易於維護修改的 CSS。

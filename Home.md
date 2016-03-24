@@ -1,4 +1,4 @@
-- [rscss](https://github.com/EddieWen-Taiwan/rscss/wiki/rscss-繁中翻譯)
+- [rscss 繁中翻譯](https://github.com/EddieWen-Taiwan/rscss/wiki/rscss-繁中翻譯)
 - **元件 (Components)**
   - [元件 (Components)](https://github.com/EddieWen-Taiwan/rscss/wiki/元件-(Components))
   - [元素 (Elements)](https://github.com/EddieWen-Taiwan/rscss/wiki/元素-(Elements))

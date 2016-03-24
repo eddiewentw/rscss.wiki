@@ -52,7 +52,4 @@
 如何處理複雜的元素架構？使用"巢狀(Nest)"結構
 [Continue →](https://github.com/EddieWen-Taiwan/rscss/wiki/巢狀元件-(Nested-components))
 
-<!--
-How do you deal with complex elements? Nest them.
-[Continue →](nested-components.md)
--->
+<!-- How do you deal with complex elements? Nest them. -->

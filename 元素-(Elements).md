@@ -2,7 +2,7 @@
 
 <!-- Elements are things inside your component. -->
 
-![](images/component-elements.png)
+![](https://raw.githubusercontent.com/EddieWen-Taiwan/rscss/Traditional-Chinese/docs/images/component-modifiers.png)
 
 ## 元素命名
 
